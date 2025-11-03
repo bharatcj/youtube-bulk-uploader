@@ -32,6 +32,7 @@ mkdir videos
 
 # 4) Run
 python youtube_bulk_upload.py
+```
 
 On first run your browser opens for Google sign-in and consent. A `yt_token.json` will be created for future runs.
 
@@ -98,7 +99,7 @@ Open `youtube_bulk_upload.py` and adjust these values near the top:
 * **“Access blocked: app hasn’t completed verification”**
   Add your Google account under **OAuth consent screen → Test users**. Make sure you’re signing in with that account. Delete `yt_token.json` to re-consent.
 
-* **`youtubeSignupRequired`**
+* **`youtu  eSignupRequired`**
   The authorized Google account must have an existing YouTube channel (visit YouTube once and complete channel setup).
 
 * **Token errors / stuck consent**
